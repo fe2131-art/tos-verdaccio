@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Verdaccio TOS 7 Docker application.
+# File name MUST be: verdaccio.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio 是为 TerraMaster NAS 打造的开源私有 npm 注册表：在局域网内发布和安装您自己的 JavaScript 软件包，并代理和缓存公共 npm 注册表，加快重复安装。基于 Verdaccio 官方容器镜像打包（MIT 许可证），单个容器即是完整安装，无需外部数据库。软件包和账户存储在 TOS 数据文件夹中，请将其与 NAS 的其他数据一起备份并妥善保管。没有预先创建的账户，也没有默认密码，但上游默认配置开放注册：任何能访问该端口的人都可以注册账户、发布和下载软件包，因此请仅在可信局域网中使用，不要暴露到局域网之外。获取公共软件包需要互联网访问。配置为镜像内置的上游默认配置，不存储在数据文件夹中。 发布时也会检查公共注册表，因此同样需要互联网访问。"
+
+[zh-hk]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio 是為 TerraMaster NAS 打造的開源私有 npm 註冊表：在區域網路內發布和安裝您自己的 JavaScript 套件，並代理和快取公共 npm 註冊表，加快重複安裝。基於 Verdaccio 官方容器映像打包（MIT 授權），單個容器即是完整安裝，無需外部資料庫。套件和帳戶儲存在 TOS 資料資料夾中，請將其與 NAS 的其他資料一起備份並妥善保管。沒有預先建立的帳戶，也沒有預設密碼，但上游預設設定開放註冊：任何能存取該連接埠的人都可以註冊帳戶、發布和下載套件，因此請僅在可信區域網路中使用，不要暴露到區域網路之外。取得公共套件需要網際網路存取。設定為映像內置的上游預設設定，不儲存在資料資料夾中。 發布時也會檢查公共註冊表，因此同樣需要網際網路存取。"
+
+[en-us]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio is an open-source private npm registry for your TerraMaster NAS: publish and install your own JavaScript packages on your local network, with proxying and caching of the public npm registry for faster repeat installs. Packaged from the official Verdaccio container image (MIT license), a single container is a complete installation with no external database needed. Packages and accounts are stored in the TOS data folder, so back that folder up with the rest of your NAS data and keep it private. No account is pre-created and there is no default password, but registration is open in the upstream default configuration: anyone who can reach the port can register an account and publish and download packages, so use it only on a trusted LAN and do not expose it beyond the LAN. Fetching public packages needs internet access. The configuration is the upstream default baked into the image and is not stored in the data folder. Publishing also checks the public registry, so it needs internet access too."
+
+[ko-kr]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio는 TerraMaster NAS를 위한 오픈소스 비공개 npm 레지스트리입니다. 로컬 네트워크에서 자체 JavaScript 패키지를 게시하고 설치할 수 있으며, 공개 npm 레지스트리를 프록시하고 캐시하여 반복 설치를 빠르게 합니다. Verdaccio 공식 컨테이너 이미지(MIT 라이선스)로 패키징되었으며 단일 컨테이너가 완전한 설치이고 외부 데이터베이스가 필요 없습니다. 패키지와 계정은 TOS 데이터 폴더에 저장되므로 NAS의 나머지 데이터와 함께 백업하고 비공개로 유지하세요. 미리 생성된 계정은 없고 기본 비밀번호도 없지만, 업스트림 기본 구성에서는 등록이 열려 있습니다. 포트에 접근할 수 있는 누구나 계정을 등록하고 패키지를 게시하고 다운로드할 수 있으므로 신뢰할 수 있는 LAN에서만 사용하고 LAN 밖에 노출하지 마세요. 공개 패키지를 가져오려면 인터넷 접속이 필요합니다. 구성은 이미지에 내장된 업스트림 기본값이며 데이터 폴더에 저장되지 않습니다. 게시할 때도 공개 레지스트리를 확인하므로 인터넷 접속이 필요합니다."
+
+[ja-jp]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio は TerraMaster NAS のためのオープンソースのプライベート npm レジストリです。ローカルネットワーク内で自前の JavaScript パッケージを公開・インストールでき、公開 npm レジストリのプロキシとキャッシュにより繰り返しのインストールも高速化します。Verdaccio 公式コンテナイメージ（MIT ライセンス）でパッケージングされ、単一コンテナで完結し、外部データベースは不要です。パッケージとアカウントは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップし、非公開に保ってください。アカウントは事前に作成されておらず既定パスワードもありませんが、上流の既定設定では登録が開放されています。ポートに到達できる人は誰でもアカウントを登録し、パッケージを公開・ダウンロードできるため、信頼できる LAN 内でのみ使用し、LAN の外に公開しないでください。公開パッケージの取得にはインターネット接続が必要です。設定はイメージ内蔵の上流既定値で、データフォルダには保存されません。 公開時にも公開レジストリへ確認するため、インターネット接続が必要です。"
+
+[de-de]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio ist eine quelloffene private npm-Registry für Ihr TerraMaster NAS: Veröffentlichen und installieren Sie Ihre eigenen JavaScript-Pakete im lokalen Netzwerk, mit Proxy und Cache der öffentlichen npm-Registry für schnellere wiederholte Installationen. Gepackt aus dem offiziellen Verdaccio-Container-Image (MIT-Lizenz), ist ein einzelner Container eine vollständige Installation ohne externe Datenbank. Pakete und Konten werden im TOS-Datenordner gespeichert; sichern Sie diesen Ordner mit den übrigen NAS-Daten und halten Sie ihn privat. Es ist kein Konto vorkonfiguriert und es gibt kein Standardpasswort, aber die Registrierung ist in der Standardkonfiguration des Upstream-Projekts offen: Jeder, der den Port erreichen kann, kann ein Konto registrieren und Pakete veröffentlichen und herunterladen. Verwenden Sie es daher nur in einem vertrauenswürdigen LAN und geben Sie es nicht außerhalb des LAN frei. Das Abrufen öffentlicher Pakete erfordert Internetzugang. Die Konfiguration ist der in das Image eingebaute Upstream-Standard und wird nicht im Datenordner gespeichert. Beim Veröffentlichen wird ebenfalls die öffentliche Registry geprüft, daher ist auch dafür Internetzugang erforderlich."
+
+[fr-fr]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio est un registre npm privé open source pour votre NAS TerraMaster : publiez et installez vos propres paquets JavaScript sur votre réseau local, avec proxy et cache du registre npm public pour des installations répétées plus rapides. Empaqueté à partir de l'image de conteneur officielle de Verdaccio (licence MIT), un seul conteneur constitue une installation complète, sans base de données externe. Les paquets et les comptes sont stockés dans le dossier de données TOS : sauvegardez ce dossier avec le reste de vos données NAS et gardez-le privé. Aucun compte n'est pré-créé et il n'y a pas de mot de passe par défaut, mais l'inscription est ouverte dans la configuration par défaut en amont : toute personne pouvant atteindre le port peut créer un compte et publier et télécharger des paquets. Utilisez-le donc uniquement sur un réseau local de confiance et ne l'exposez pas au-delà du réseau local. La récupération de paquets publics nécessite un accès à Internet. La configuration est celle par défaut en amont, intégrée à l'image, et n'est pas stockée dans le dossier de données. La publication vérifie aussi le registre public, elle nécessite donc également un accès à Internet."
+
+[it-it]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio è un registro npm privato open source per il tuo NAS TerraMaster: pubblica e installa i tuoi pacchetti JavaScript sulla rete locale, con proxy e cache del registro npm pubblico per installazioni ripetute più rapide. Confezionato dall'immagine container ufficiale di Verdaccio (licenza MIT), un singolo container è un'installazione completa senza database esterno. Pacchetti e account sono archiviati nella cartella dati TOS: esegui il backup di tale cartella con il resto dei dati del NAS e mantienila privata. Nessun account è pre-creato e non esiste una password predefinita, ma la registrazione è aperta nella configurazione predefinita upstream: chiunque possa raggiungere la porta può registrare un account e pubblicare e scaricare pacchetti, quindi usalo solo su una LAN fidata e non esporlo oltre la LAN. Il recupero di pacchetti pubblici richiede l'accesso a Internet. La configurazione è quella predefinita upstream incorporata nell'immagine e non è archiviata nella cartella dati. Anche la pubblicazione verifica il registro pubblico, quindi richiede anch'essa l'accesso a Internet."
+
+[es-es]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio es un registro npm privado de código abierto para tu NAS TerraMaster: publica e instala tus propios paquetes de JavaScript en tu red local, con proxy y caché del registro npm público para instalaciones repetidas más rápidas. Empaquetado desde la imagen de contenedor oficial de Verdaccio (licencia MIT), un solo contenedor es una instalación completa sin necesidad de base de datos externa. Los paquetes y las cuentas se almacenan en la carpeta de datos de TOS, así que haz copia de seguridad de esa carpeta con el resto de tus datos del NAS y mantenla privada. No hay ninguna cuenta precreada ni contraseña predeterminada, pero el registro está abierto en la configuración predeterminada upstream: cualquiera que pueda llegar al puerto puede registrar una cuenta y publicar y descargar paquetes, así que úsalo solo en una LAN de confianza y no lo expongas fuera de la LAN. Obtener paquetes públicos requiere acceso a Internet. La configuración es la predeterminada upstream integrada en la imagen y no se almacena en la carpeta de datos. La publicación también comprueba el registro público, por lo que también necesita acceso a Internet."
+
+[hu-hu]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "A Verdaccio egy nyílt forráskódú privát npm-regisztrációs szolgáltatás a TerraMaster NAS-hoz: tegye közzé és telepítse saját JavaScript-csomagjait a helyi hálózaton, a nyilvános npm-regiszter proxyzásával és gyorsítótárazásával a gyorsabb ismételt telepítésekért. A hivatalos Verdaccio konténerképből csomagolva (MIT-licenc) egyetlen konténer teljes telepítést ad, külső adatbázis nélkül. A csomagok és fiókok a TOS adatmappában tárolódnak, ezért készítsen biztonsági másolatot erről a mappáról a NAS többi adatával együtt, és tartsa privátként. Nincs előre létrehozott fiók és nincs alapértelmezett jelszó, de a regisztráció nyitott az upstream alapértelmezett konfigurációban: bárki, aki eléri a portot, regisztrálhat fiókot, valamint közzétehet és letölthet csomagokat, ezért csak megbízható LAN-on használja, és ne tegye elérhetővé a LAN-on kívül. A nyilvános csomagok letöltéséhez internet-hozzáférés szükséges. A konfiguráció a képbe épített upstream alapértelmezés, és nem az adatmappában tárolódik. A közzététel is ellenőrzi a nyilvános regisztert, ezért ahhoz is internet-hozzáférés szükséges."
+
+[pl-pl]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio to otwartoźródłowy prywatny rejestr npm dla Twojego NAS TerraMaster: publikuj i instaluj własne pakiety JavaScript w sieci lokalnej, z proxy i pamięcią podręczną publicznego rejestru npm dla szybszych powtarzanych instalacji. Spakowane z oficjalnego obrazu kontenera Verdaccio (licencja MIT), jeden kontener to kompletna instalacja bez zewnętrznej bazy danych. Pakiety i konta są przechowywane w folderze danych TOS, więc wykonaj kopię zapasową tego folderu wraz z resztą danych NAS i zachowaj go jako prywatny. Żadne konto nie jest wstępnie utworzone i nie ma domyślnego hasła, ale rejestracja jest otwarta w domyślnej konfiguracji upstream: każdy, kto może dotrzeć do portu, może zarejestrować konto oraz publikować i pobierać pakiety, więc używaj go tylko w zaufanej sieci LAN i nie wystawiaj poza LAN. Pobieranie publicznych pakietów wymaga dostępu do Internetu. Konfiguracja jest domyślną konfiguracją upstream wbudowaną w obraz i nie jest przechowywana w folderze danych. Publikowanie również sprawdza publiczny rejestr, więc także wymaga dostępu do Internetu."
+
+[tr-tr]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio, TerraMaster NAS'ınız için açık kaynaklı özel bir npm kayıt defteridir: kendi JavaScript paketlerinizi yerel ağınızda yayınlayın ve kurun; daha hızlı tekrarlanan kurulumlar için genel npm kayıt defterinin proxy'si ve önbelleği de dahildir. Resmi Verdaccio konteyner imajından paketlenmiştir (MIT lisansı); tek bir konteyner, harici veritabanı gerektirmeyen eksiksiz bir kurulumdur. Paketler ve hesaplar TOS veri klasöründe saklanır, bu yüzden bu klasörü NAS verilerinizin geri kalanıyla birlikte yedekleyin ve gizli tutun. Önceden oluşturulmuş hesap yoktur ve varsayılan parola yoktur, ancak upstream varsayılan yapılandırmasında kayıt açıktır: porta ulaşabilen herkes hesap kaydedebilir, paket yayınlayabilir ve indirebilir; bu yüzden yalnızca güvenilir bir LAN'da kullanın ve LAN dışına açmayın. Genel paketleri getirmek internet erişimi gerektirir. Yapılandırma, imaja gömülü upstream varsayılanıdır ve veri klasöründe saklanmaz. Yayınlama da genel kayıt defterini denetler, bu yüzden onun için de internet erişimi gerekir."
+
+[ru-ru]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio — это частный реестр npm с открытым исходным кодом для вашего NAS TerraMaster: публикуйте и устанавливайте собственные пакеты JavaScript в локальной сети, с проксированием и кэшированием публичного реестра npm для более быстрых повторных установок. Упаковано из официального образа контейнера Verdaccio (лицензия MIT), один контейнер — это полная установка без внешней базы данных. Пакеты и учётные записи хранятся в папке данных TOS, поэтому резервируйте эту папку вместе с остальными данными NAS и держите её в тайне. Учётная запись не создана заранее и пароля по умолчанию нет, но регистрация открыта в конфигурации upstream по умолчанию: любой, кто может достичь порта, может зарегистрировать учётную запись, публиковать и скачивать пакеты, поэтому используйте его только в доверенной локальной сети и не открывайте за её пределы. Получение публичных пакетов требует доступа в Интернет. Конфигурация — это встроенная в образ конфигурация upstream по умолчанию, она не хранится в папке данных. Публикация также проверяет публичный реестр, поэтому ей тоже требуется доступ в Интернет."
+
+[pt-pt]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "O Verdaccio é um registo npm privado de código aberto para o seu NAS TerraMaster: publique e instale os seus próprios pacotes JavaScript na sua rede local, com proxy e cache do registo npm público para instalações repetidas mais rápidas. Empacotado a partir da imagem de contentor oficial do Verdaccio (licença MIT), um único contentor é uma instalação completa sem necessidade de base de dados externa. Os pacotes e as contas são armazenados na pasta de dados do TOS, por isso faça cópia de segurança dessa pasta com o resto dos dados do NAS e mantenha-a privada. Nenhuma conta é pré-criada e não existe palavra-passe predefinida, mas o registo está aberto na configuração predefinida upstream: qualquer pessoa que consiga alcançar a porta pode registar uma conta e publicar e transferir pacotes, por isso utilize-o apenas numa LAN de confiança e não o exponha para além da LAN. Obter pacotes públicos requer acesso à Internet. A configuração é a predefinida upstream incorporada na imagem e não é armazenada na pasta de dados. A publicação também verifica o registo público, pelo que também necessita de acesso à Internet."
+
+[cs-cz]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio je open source soukromý registr npm pro váš NAS TerraMaster: publikujte a instalujte vlastní balíčky JavaScriptu v místní síti, s proxy a mezipamětí veřejného registru npm pro rychlejší opakované instalace. Zabalené z oficiálního kontejnerového obrazu Verdaccio (licence MIT) představuje jeden kontejner kompletní instalaci bez externí databáze. Balíčky a účty jsou uloženy ve složce dat TOS, proto tuto složku zálohujte spolu se zbytkem dat NAS a udržujte ji v soukromí. Žádný účet není předem vytvořen a neexistuje výchozí heslo, ale registrace je v výchozí konfiguraci upstream otevřená: kdokoli, kdo se dostane na port, si může zaregistrovat účet a publikovat a stahovat balíčky, proto jej používejte pouze v důvěryhodné síti LAN a nevystavujte jej mimo LAN. Stahování veřejných balíčků vyžaduje přístup k internetu. Konfigurace je výchozí konfigurace upstream zabudovaná do obrazu a není uložena ve složce dat. Publikování také kontroluje veřejný registr, takže i k němu je nutný přístup k internetu."
+
+[da-dk]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio er et open source privat npm-register til din TerraMaster NAS: udgiv og installer dine egne JavaScript-pakker på dit lokale netværk, med proxy og cache af det offentlige npm-register for hurtigere gentagne installationer. Pakket fra det officielle Verdaccio-containerbillede (MIT-licens) er en enkelt container en komplet installation uden ekstern database. Pakker og konti gemmes i TOS-data mappen, så sikkerhedskopier den mappe sammen med resten af dine NAS-data og hold den privat. Ingen konto er oprettet på forhånd, og der er ingen standardadgangskode, men registrering er åben i upstream-standardkonfigurationen: enhver, der kan nå porten, kan registrere en konto og udgive og downloade pakker, så brug den kun på et betroet LAN og eksponer den ikke uden for LAN'et. Hentning af offentlige pakker kræver internetadgang. Konfigurationen er upstream-standarden indbygget i billedet og gemmes ikke i datamappen. Udgivelse kontrollerer også det offentlige register, så det kræver også internetadgang."
+
+[nl-nl]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio is een open source privé npm-register voor uw TerraMaster NAS: publiceer en installeer uw eigen JavaScript-pakketten op uw lokale netwerk, met proxy en cache van het openbare npm-register voor snellere herhaalde installaties. Verpakt vanuit de officiële Verdaccio-containerimage (MIT-licentie) is één container een complete installatie zonder externe database. Pakketten en accounts worden opgeslagen in de TOS-gegevensmap, dus maak een back-up van die map met de rest van uw NAS-gegevens en houd deze privé. Er is geen account vooraf aangemaakt en er is geen standaardwachtwoord, maar registratie staat open in de standaardconfiguratie van upstream: iedereen die de poort kan bereiken, kan een account registreren en pakketten publiceren en downloaden, dus gebruik het alleen op een vertrouwd LAN en stel het niet bloot buiten het LAN. Het ophalen van openbare pakketten vereist internettoegang. De configuratie is de upstream-standaard die in de image is ingebouwd en wordt niet opgeslagen in de gegevensmap. Publiceren controleert ook het openbare register, dus daarvoor is eveneens internettoegang nodig."
+
+[nb-no]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio er et åpen kildekode privat npm-register for TerraMaster NAS-en din: publiser og installer dine egne JavaScript-pakker på det lokale nettverket, med proxy og hurtigbuffer av det offentlige npm-registeret for raskere gjentatte installasjoner. Pakket fra det offisielle Verdaccio-containerbildet (MIT-lisens) er én container en komplett installasjon uten ekstern database. Pakker og kontoer lagres i TOS-datamappen, så sikkerhetskopier den mappen sammen med resten av NAS-dataene dine og hold den privat. Ingen konto er opprettet på forhånd og det finnes ikke noe standardpassord, men registrering er åpen i upstream-standardkonfigurasjonen: alle som kan nå porten, kan registrere en konto og publisere og laste ned pakker, så bruk den kun på et pålitelig LAN og ikke eksponer den utenfor LAN-et. Henting av offentlige pakker krever internettilgang. Konfigurasjonen er upstream-standarden innebygd i bildet og lagres ikke i datamappen. Publisering kontrollerer også det offentlige registeret, så det krever også internettilgang."
+
+[sv-se]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio är ett privat npm-register med öppen källkod för din TerraMaster NAS: publicera och installera dina egna JavaScript-paket på ditt lokala nätverk, med proxy och cache av det offentliga npm-registret för snabbare upprepade installationer. Paketerat från den officiella Verdaccio-containerbilden (MIT-licens) är en enda container en komplett installation utan extern databas. Paket och konton lagras i TOS-datamappen, så säkerhetskopiera den mappen med resten av dina NAS-data och håll den privat. Inget konto är förskapat och det finns inget standardlösenord, men registrering är öppen i upstream-standardkonfigurationen: alla som kan nå porten kan registrera ett konto och publicera och ladda ner paket, så använd den endast på ett betrott LAN och exponera den inte utanför LAN:et. Att hämta offentliga paket kräver internetåtkomst. Konfigurationen är upstream-standarden inbyggd i bilden och lagras inte i datamappen. Publicering kontrollerar också det offentliga registret, så det kräver också internetåtkomst."
+
+[el-gr]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Το Verdaccio είναι ένα ιδιωτικό μητρώο npm ανοικτού κώδικα για το TerraMaster NAS σας: δημοσιεύστε και εγκαταστήστε τα δικά σας πακέτα JavaScript στο τοπικό σας δίκτυο, με διακομιστή μεσολάβησης και προσωρινή μνήμη του δημόσιου μητρώου npm για ταχύτερες επαναλαμβανόμενες εγκαταστάσεις. Συσκευασμένο από την επίσημη εικόνα κοντέινερ του Verdaccio (άδεια MIT), ένα μόνο κοντέινερ είναι μια πλήρης εγκατάσταση χωρίς εξωτερική βάση δεδομένων. Τα πακέτα και οι λογαριασμοί αποθηκεύονται στον φάκελο δεδομένων TOS, οπότε δημιουργήστε αντίγραφο ασφαλείας αυτού του φακέλου μαζί με τα υπόλοιπα δεδομένα NAS και κρατήστε τον ιδιωτικό. Κανένας λογαριασμός δεν είναι προδημιουργημένος και δεν υπάρχει προεπιλεγμένος κωδικός πρόσβασης, αλλά η εγγραφή είναι ανοικτή στην προεπιλεγμένη διαμόρφωση upstream: οποιοσδήποτε μπορεί να φτάσει στη θύρα μπορεί να εγγράψει λογαριασμό και να δημοσιεύσει και να κατεβάσει πακέτα, οπότε χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε πέρα από το LAN. Η λήψη δημόσιων πακέτων απαιτεί πρόσβαση στο Διαδίκτυο. Η διαμόρφωση είναι η προεπιλεγμένη upstream ενσωματωμένη στην εικόνα και δεν αποθηκεύεται στον φάκελο δεδομένων. Η δημοσίευση ελέγχει επίσης το δημόσιο μητρώο, οπότε απαιτεί επίσης πρόσβαση στο Διαδίκτυο."
+
+[ro-ro]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio este un registru npm privat open source pentru NAS-ul dvs. TerraMaster: publicați și instalați propriile pachete JavaScript în rețeaua locală, cu proxy și cache ale registrului npm public pentru instalări repetate mai rapide. Ambalat din imaginea oficială de container Verdaccio (licență MIT), un singur container este o instalare completă fără bază de date externă. Pachetele și conturile sunt stocate în folderul de date TOS, așa că faceți o copie de rezervă a acelui folder împreună cu restul datelor NAS și păstrați-l privat. Niciun cont nu este pre-creat și nu există o parolă implicită, dar înregistrarea este deschisă în configurația implicită upstream: oricine poate ajunge la port poate înregistra un cont și poate publica și descărca pachete, așa că utilizați-l doar într-o rețea LAN de încredere și nu îl expuneți în afara LAN-ului. Preluarea pachetelor publice necesită acces la Internet. Configurația este cea implicită upstream încorporată în imagine și nu este stocată în folderul de date. Publicarea verifică, de asemenea, registrul public, deci necesită și ea acces la Internet."
+
+[th-th]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio คือรีจิสทรี npm ส่วนตัวแบบโอเพนซอร์สสำหรับ TerraMaster NAS ของคุณ: เผยแพร่และติดตั้งแพ็กเกจ JavaScript ของคุณเองบนเครือข่ายท้องถิ่น พร้อมพร็อกซีและแคชของรีจิสทรี npm สาธารณะเพื่อการติดตั้งซ้ำที่รวดเร็วขึ้น บรรจุจากอิมเมจคอนเทนเนอร์ Verdaccio อย่างเป็นทางการ (สัญญาอนุญาต MIT) คอนเทนเนอร์เดียวคือการติดตั้งที่สมบูรณ์โดยไม่ต้องใช้ฐานข้อมูลภายนอก แพ็กเกจและบัญชีจะถูกจัดเก็บในโฟลเดอร์ข้อมูล TOS ดังนั้นโปรดสำรองข้อมูลโฟลเดอร์นั้นพร้อมกับข้อมูล NAS ส่วนที่เหลือและเก็บไว้เป็นส่วนตัว ไม่มีการสร้างบัญชีไว้ล่วงหน้าและไม่มีรหัสผ่านเริ่มต้น แต่การลงทะเบียนเปิดอยู่ในคอนฟิกูเรชันเริ่มต้นของ upstream: ทุกคนที่เข้าถึงพอร์ตได้สามารถลงทะเบียนบัญชี เผยแพร่และดาวน์โหลดแพ็กเกจได้ ดังนั้นใช้เฉพาะใน LAN ที่เชื่อถือได้และอย่าเปิดเผยออกนอก LAN การดึงแพ็กเกจสาธารณะต้องใช้อินเทอร์เน็ต คอนฟิกูเรชันเป็นค่าเริ่มต้นของ upstream ที่ฝังอยู่ในอิมเมจและไม่ได้จัดเก็บในโฟลเดอร์ข้อมูล การเผยแพร่จะตรวจสอบรีจิสทรีสาธารณะด้วย จึงต้องใช้อินเทอร์เน็ตเช่นกัน"
+
+[vi-vn]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio là một registry npm riêng tư mã nguồn mở cho NAS TerraMaster của bạn: xuất bản và cài đặt các gói JavaScript của riêng bạn trên mạng cục bộ, với proxy và bộ nhớ đệm của registry npm công cộng để cài đặt lặp lại nhanh hơn. Được đóng gói từ image container Verdaccio chính thức (giấy phép MIT), một container duy nhất là một bản cài đặt hoàn chỉnh mà không cần cơ sở dữ liệu bên ngoài. Các gói và tài khoản được lưu trữ trong thư mục dữ liệu TOS, vì vậy hãy sao lưu thư mục đó cùng với phần còn lại của dữ liệu NAS và giữ nó riêng tư. Không có tài khoản nào được tạo sẵn và không có mật khẩu mặc định, nhưng việc đăng ký đang mở trong cấu hình mặc định upstream: bất kỳ ai có thể truy cập cổng đều có thể đăng ký tài khoản và xuất bản và tải xuống các gói, vì vậy chỉ sử dụng nó trên LAN đáng tin cậy và không phơi bày nó ra ngoài LAN. Việc lấy các gói công cộng cần truy cập Internet. Cấu hình là mặc định upstream tích hợp trong image và không được lưu trữ trong thư mục dữ liệu. Việc xuất bản cũng kiểm tra registry công cộng, vì vậy nó cũng cần truy cập Internet."
+
+[id-id]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio adalah registri npm pribadi sumber terbuka untuk NAS TerraMaster Anda: publikasikan dan instal paket JavaScript Anda sendiri di jaringan lokal, dengan proxy dan cache registri npm publik untuk instalasi berulang yang lebih cepat. Dikemas dari image kontainer Verdaccio resmi (lisensi MIT), satu kontainer adalah instalasi lengkap tanpa database eksternal. Paket dan akun disimpan di folder data TOS, jadi cadangkan folder tersebut bersama sisa data NAS Anda dan jaga kerahasiaannya. Tidak ada akun yang dibuat sebelumnya dan tidak ada kata sandi default, tetapi pendaftaran terbuka dalam konfigurasi default upstream: siapa pun yang dapat mencapai port dapat mendaftarkan akun serta mempublikasikan dan mengunduh paket, jadi gunakan hanya di LAN tepercaya dan jangan mengeksposnya di luar LAN. Mengambil paket publik memerlukan akses internet. Konfigurasi adalah default upstream yang tertanam dalam image dan tidak disimpan di folder data. Penerbitan juga memeriksa registri publik, jadi itu juga memerlukan akses internet."
+
+[ar-sa]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio هو سجل npm خاص مفتوح المصدر لجهاز TerraMaster NAS الخاص بك: انشر وثبّت حزم JavaScript الخاصة بك على شبكتك المحلية، مع وكيل وتخزين مؤقت لسجل npm العام من أجل تثبيتات متكررة أسرع. مُحزّم من صورة حاوية Verdaccio الرسمية (ترخيص MIT)، حاوية واحدة هي تثبيت كامل دون الحاجة إلى قاعدة بيانات خارجية. تُخزّن الحزم والحسابات في مجلد بيانات TOS، لذا انسخ ذلك المجلد احتياطيًا مع بقية بيانات NAS وحافظ على خصوصيته. لا يوجد حساب مُنشأ مسبقًا ولا كلمة مرور افتراضية، لكن التسجيل مفتوح في تكوين upstream الافتراضي: أي شخص يمكنه الوصول إلى المنفذ يمكنه تسجيل حساب ونشر الحزم وتنزيلها، لذا استخدمه فقط على شبكة LAN موثوقة ولا تعرّضه خارج الشبكة المحلية. جلب الحزم العامة يتطلب الوصول إلى الإنترنت. التكوين هو الافتراضي upstream المدمج في الصورة ولا يُخزّن في مجلد البيانات. النشر يتحقق أيضًا من السجل العام، لذا يتطلب أيضًا الوصول إلى الإنترنت."
+
+[he-il]
+name = "Verdaccio"
+auth = "__PUBLISHER__"
+descript = "Verdaccio הוא רישום npm פרטי בקוד פתוח עבור ה-NAS של TerraMaster שלכם: פרסמו והתקינו חבילות JavaScript משלכם ברשת המקומית, עם פרוקסי ומטמון של רישום ה-npm הציבורי להתקנות חוזרות מהירות יותר. ארוז מתמונת המכולה הרשמית של Verdaccio (רישיון MIT), מכולה אחת היא התקנה מלאה ללא מסד נתונים חיצוני. חבילות וחשבונות מאוחסנים בתיקיית הנתונים של TOS, לכן גבו תיקייה זו עם שאר נתוני ה-NAS ושמרו עליה פרטית. לא נוצר חשבון מראש ואין סיסמת ברירת מחדל, אך ההרשמה פתוחה בתצורת ברירת המחדל של upstream: כל מי שיכול להגיע לפורט יכול לרשום חשבון ולפרסם ולהוריד חבילות, לכן השתמשו בו רק ב-LAN מהימן ואל תחשפו אותו מחוץ ל-LAN. הבאת חבילות ציבוריות דורשת גישה לאינטרנט. התצורה היא ברירת המחדל של upstream המובנית בתמונה ואינה מאוחסנת בתיקיית הנתונים. הפרסום בודק גם את הרישום הציבורי, לכן גם הוא דורש גישה לאינטרנט."

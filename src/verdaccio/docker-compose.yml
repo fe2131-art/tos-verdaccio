@@ -1,0 +1,63 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Verdaccio image, latest stable release
+    # 6.11.4 (image tag 6.11.4, upstream semver; a
+    # lightweight private npm registry with proxy/cache
+    # of the public npm registry, MIT, port 4873). This
+    # is the image the Verdaccio project itself publishes
+    # on Docker Hub as verdaccio/verdaccio.
+    image: verdaccio/verdaccio:6.11.4
+    container_name: __APP_ID__
+    hostname: verdaccio
+    restart: unless-stopped
+    volumes:
+      # Official layout: the single /verdaccio/storage
+      # volume holds the published packages, the cached
+      # proxy packages and the account (htpasswd) file.
+      # Back the TOS data folder up with the rest of the
+      # NAS data, and keep it private: it contains your
+      # private packages and account password hashes.
+      # The configuration is the upstream default baked
+      # into the image (/verdaccio/conf/config.yaml) and
+      # is not stored in the data folder.
+      - /Volume1/DockerAppData/__APP_ID__/data:/verdaccio/storage
+    # Web interface and npm registry API (Verdaccio
+    # listens on port 4873 inside the container).
+    ports:
+      - "18137:4873"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: override — the image runs as its own
+    # built-in non-root user (uid 10001) as upstream
+    # ships it. No command: override — the image
+    # Entrypoint (uid_entrypoint) with the default Cmd
+    # starts Verdaccio with the upstream default config
+    # on 0.0.0.0:4873. No external database is needed:
+    # packages and accounts live in the storage volume.
+    # No account is pre-created and no default password
+    # or fixed secret is packaged, but registration is
+    # open in the upstream default configuration:
+    # anyone who can reach the port can register an
+    # account, publish packages and download packages,
+    # so the .lang says to use it only on a trusted LAN
+    # and not expose it beyond the LAN, in all 26
+    # languages. Fetching public packages proxies and
+    # caches registry.npmjs.org, so that needs internet
+    # access (also disclosed).
+    healthcheck:
+      # The image ships no HEALTHCHECK; busybox wget is
+      # in the alpine base. Probe the registry ping
+      # endpoint on loopback; proxy variables are unset
+      # for this probe so they cannot divert it.
+      test: ["CMD-SHELL", "env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY wget -q -O /dev/null http://127.0.0.1:4873/-/ping"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+x-app-meta:
+  web:
+    port: 18137
+    protocol: http
