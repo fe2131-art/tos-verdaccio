@@ -10,18 +10,20 @@ services:
     # on Docker Hub as verdaccio/verdaccio.
     image: verdaccio/verdaccio:6.11.4
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 10001.
+    user: "10001"
     hostname: verdaccio
     restart: unless-stopped
+    # Official layout: the single /verdaccio/storage
+    # volume holds the published packages, the cached
+    # proxy packages and the account (htpasswd) file.
+    # Back the TOS data folder up with the rest of the
+    # NAS data, and keep it private: it contains your
+    # private packages and account password hashes.
+    # The configuration is the upstream default baked
+    # into the image (/verdaccio/conf/config.yaml) and
+    # is not stored in the data folder.
     volumes:
-      # Official layout: the single /verdaccio/storage
-      # volume holds the published packages, the cached
-      # proxy packages and the account (htpasswd) file.
-      # Back the TOS data folder up with the rest of the
-      # NAS data, and keep it private: it contains your
-      # private packages and account password hashes.
-      # The configuration is the upstream default baked
-      # into the image (/verdaccio/conf/config.yaml) and
-      # is not stored in the data folder.
       - /Volume1/DockerAppData/__APP_ID__/data:/verdaccio/storage
     # Web interface and npm registry API (Verdaccio
     # listens on port 4873 inside the container).
@@ -29,7 +31,7 @@ services:
       - "18137:4873"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: override — the image runs as its own
+    # V1 remediation 2026-12-14: user: now set explicitly in this file (previously no user field) — the image runs as its own
     # built-in non-root user (uid 10001) as upstream
     # ships it. No command: override — the image
     # Entrypoint (uid_entrypoint) with the default Cmd
