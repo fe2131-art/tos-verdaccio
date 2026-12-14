@@ -1,44 +1,33 @@
-# Verdaccio for TOS 7 (TerraMaster App Center package)
+# verdaccio for TOS 7 (TerraMaster App Center package)
 
-A TOS 7 **Docker application package** for
-[Verdaccio](https://verdaccio.org/) — the open-source
-private npm registry: publish and install your own
-JavaScript packages on your local network, with proxying
-and caching of the public npm registry — for TerraMaster
-NAS devices running TOS 7.0+.
-
-Single container, no external database. Packaged from the
-official Verdaccio container image,
-`verdaccio/verdaccio:6.11.4`. Published packages, cached
-proxy packages and accounts are stored in the TOS data
-folder.
-
-## License
-
-Verdaccio is licensed under the **MIT** license; see
-`upstream-LICENSE.txt`. There is no commercial carve-out
-in the shipped image.
-
-## First run
-
-No account is pre-created and no default password is
-packaged, but registration is open by default: anyone who
-can reach the port can register an account, publish
-packages and download packages, so use it only on a
-trusted LAN and do not expose it beyond the LAN. Fetching
-and publishing public packages needs internet access to
-the public npm registry. Keep the data folder private and
-back it up: it contains your private packages and account
-password hashes.
+A TOS 7 Docker application package for verdaccio 6.11.4-1,
+packaged unmodified from the official upstream Docker image.
+Official site: https://verdaccio.org/
+Help / documentation: https://verdaccio.org/
+Source repository: https://github.com/fe2131-art/tos-verdaccio
+Publisher: fe2131-art
 
 ## Package contents
 
-The submitted package (attached to this repository's Releases) contains exactly four files at the root: `config.ini`, the `.lang` listing text, the `.svg` icon and `docker-compose.yml`, per Chapter 9 of the TOS 7 Application Development Guide. This repository holds the package sources (`src/`), the build script (`build_packages.py`) and the upstream licence text (`upstream-LICENSE.txt`).
+The submitted package (`verdaccio-fe2131art.tar.gz`, attached to this
+repository's Releases) contains exactly four files at the root:
+`config.ini`, `verdaccio-fe2131art.lang`, `verdaccio-fe2131art.svg` and
+`docker-compose.yml`, per Chapter 9 of the TOS 7 Application
+Development Guide. This repository holds the package sources
+(`src/`), the build script (`build_packages.py`) and the upstream
+licence text (`upstream-LICENSE.txt`).
 
 ## Privacy policy
 
-Privacy policy: this package stores all application data only in its TOS data folder on this NAS. The packager collects no personal data. Retention period: data is retained only until the user deletes it in the application or uninstalls with data deletion; nothing is retained by the packager. User rights: users can access, correct and delete all of their data at any time through the application and the NAS file manager. Deletion channel: delete the data in the application, remove the app data folder in the NAS file manager, or uninstall with data deletion. Third-party sharing: no data is shared with third parties except as stated in the third-party API disclosure below, and the data actually sent at runtime is limited to what that disclosure states. Security measures: keep the NAS and this application updated, protect the NAS account with a strong password, and use the application on a trusted network. Privacy policy URL: https://github.com/fe2131-art/tos-verdaccio#privacy-policy
+Privacy policy: this package stores all application data only in its TOS data folder on this NAS. The packager collects no personal data. Retention period: data is retained only until the user deletes it in the application or uninstalls with data deletion; nothing is retained by the packager. User rights: users can access, correct and delete all of their data at any time through the application and the NAS file manager. Deletion channel: delete the data in the application, remove the app data folder in the NAS file manager, or uninstall with data deletion. Third-party sharing: no data is shared with third parties except as stated in the third-party API disclosure below, and the data actually sent at runtime is limited to what that disclosure states. Security measures: keep the NAS and this application updated, protect the NAS account with a strong password, and use the application on a trusted network as described above. Privacy policy URL: https://github.com/fe2131-art/tos-verdaccio#privacy-policy Licence: packaged unmodified from the official upstream Docker image under the MIT licence; the full licence text and attribution are in the public source repository https://github.com/fe2131-art/tos-verdaccio (upstream-LICENSE.txt) and all trademarks belong to their owners. Third-party API disclosure: this package is an npm proxy registry. By default, requests for uncached packages are forwarded to the configured uplink (default https://registry.npmjs.org/) and the results are cached; the client IP is sent via X-Forwarded-For. `npm audit` requests are also forwarded there by default, sending dependency names and versions. Remove the `proxy` entries and set `middlewares.audit.enabled: false` to stop external calls. No telemetry or update checks are sent. The web UI loads avatars from Gravatar (gravatar.com) in the visitor's browser unless disabled.
+
+## Licence
+
+Upstream licence: MIT
+(full text in `upstream-LICENSE.txt`). This packaging is not
+affiliated with or endorsed by the upstream project; all
+trademarks belong to their owners.
 
 ## Third-party API disclosure
 
-Third-party API disclosure: this packaging adds no third-party API calls, analytics or telemetry of its own. Any external connections are made by the upstream application itself as part of its own features (such as integrations, notifications or update checks that the user configures or enables), sending only the data needed for those features to the destinations involved; see the upstream documentation linked above for details.
+Third-party API disclosure: this package is an npm proxy registry. By default, requests for uncached packages are forwarded to the configured uplink (default https://registry.npmjs.org/) and the results are cached; the client IP is sent via X-Forwarded-For. `npm audit` requests are also forwarded there by default, sending dependency names and versions. Remove the `proxy` entries and set `middlewares.audit.enabled: false` to stop external calls. No telemetry or update checks are sent. The web UI loads avatars from Gravatar (gravatar.com) in the visitor's browser unless disabled.
